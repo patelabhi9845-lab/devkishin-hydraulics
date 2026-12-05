@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devkishin Hydraulics | Home</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #090909;
+    color: white;
+}
+
+header {
+    padding: 25px 7%;
+    background: #151515;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ff6500;
+}
+
+.logo {
+    font-size: 25px;
+    color: #ff6500;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff6500;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 7%;
+    flex-wrap: wrap;
+    background: radial-gradient(circle at 75% 50%, #542308, #090909 65%);
+}
+
+.content {
+    max-width: 550px;
+    animation: appear 1s ease;
+}
+
+.content h1 {
+    font-size: clamp(40px, 6vw, 70px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.content h1 span {
+    color: #ff6500;
+    text-shadow: 0 0 25px #ff6500;
+}
+
+.content p {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 25px;
+    background: #ff6500;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #ff6500;
+}
+
+/* 3D MACHINE */
+
+.machine {
+    width: 300px;
+    height: 110px;
+    margin: 70px 30px;
+    border-radius: 20px;
+    background: linear-gradient(180deg,#ddd,#555,#222,#999);
+    box-shadow: 0 30px 50px #000, 0 0 30px #ff650055;
+    position: relative;
+    transform: rotate(-20deg);
+    animation: floating 4s ease-in-out infinite;
+}
+
+.machine::before {
+    content: "";
+    position: absolute;
+    left: -25px;
+    width: 45px;
+    height: 110px;
+    border-radius: 50%;
+    background: linear-gradient(90deg,#222,#aaa,#333);
+}
+
+.machine::after {
+    content: "";
+    position: absolute;
+    right: -140px;
+    top: 35px;
+    width: 150px;
+    height: 40px;
+    background: linear-gradient(#eee,#666,#aaa);
+}
+
+.ring {
+    position: absolute;
+    top: -8px;
+    left: 70px;
+    width: 15px;
+    height: 125px;
+    background: #ff6500;
+    box-shadow: 0 0 20px #ff6500;
+}
+
+@keyframes floating {
+    50% {
+        transform: rotate(-15deg) translateY(-20px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.info {
+    padding: 45px 7%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 25px;
+    background: #151515;
+}
+
+.info div {
+    text-align: center;
+}
+
+.info h2 {
+    color: #ff6500;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">DEVKISHIN</div>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+    <div class="content">
+        <h1>
+            POWERING INDUSTRY
+            WITH <span>PRECISION.</span>
+        </h1>
+
+        <p>
+            Welcome to Devkishin Hydraulics.
+            Premium hydraulic sealing products
+            and industrial solutions built for
+            quality, durability and performance.
+        </p>
+
+        <a href="products.html" class="btn">
+            EXPLORE PRODUCTS →
+        </a>
+    </div>
+
+    <div class="machine">
+        <div class="ring"></div>
+    </div>
+
+</section>
+
+<section class="info">
+    <div>
+        <h2>QUALITY</h2>
+        <p>Premium Products</p>
+    </div>
+
+    <div>
+        <h2>PRECISION</h2>
+        <p>Engineered Solutions</p>
+    </div>
+
+    <div>
+        <h2>TRUST</h2>
+        <p>Reliable Performance</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Devkishin Hydraulics | All Rights Reserved
+</footer>
+
+</body>
+</html>

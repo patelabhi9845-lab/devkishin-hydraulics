@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Devkishin Hydraulics</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #101010;
+            color: white;
+        }
+
+        header {
+            background: #181818;
+            padding: 22px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #ff6500;
+        }
+
+        .logo {
+            color: #ff6500;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff6500;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+            background: linear-gradient(135deg, #252525, #111);
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #ff6500;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #ccc;
+        }
+
+        .products {
+            padding: 50px 7%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #202020;
+            border: 1px solid #393939;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #ff6500;
+            box-shadow: 0 10px 25px #ff650033;
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            background: white;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: #ff6500;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #ccc;
+            font-size: 14px;
+            line-height: 1.6;
+            min-height: 65px;
+        }
+
+        .card button {
+            margin-top: 15px;
+            padding: 11px 18px;
+            background: #ff6500;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .card button:hover {
+            background: #e65300;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #181818;
+            color: #aaa;
+            border-top: 2px solid #ff6500;
+        }
+
+        @media(max-width:600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+
+/* 3D ANIMATED DESIGN */
+
+body {
+    perspective: 1200px;
+    background:
+        radial-gradient(circle at top right, #46200d, transparent 35%),
+        #101010;
+}
+
+.hero h1 {
+    text-shadow: 0 0 15px #ff6500,
+                 0 0 35px #ff6500;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #ff6500;
+    }
+    to {
+        text-shadow: 0 0 30px #ff6500,
+                     0 0 50px #ff6500;
+    }
+}
+
+.card {
+    transform-style: preserve-3d;
+    animation: float 4s ease-in-out infinite;
+}
+
+.card:nth-child(even) {
+    animation-delay: 1s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotateX(0deg);
+    }
+    50% {
+        transform: translateY(-10px) rotateX(3deg);
+    }
+}
+
+.card img {
+    transition: transform 0.5s ease;
+}
+
+.card:hover img {
+    transform: scale(1.08) translateZ(15px);
+}
+
+.card-content {
+    transform: translateZ(15px);
+}
+
+button {
+    transition: 0.3s;
+    box-shadow: 0 0 10px #ff650055;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 0 25px #ff6500;
+}
+.view-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 18px;
+    background: #ff6500;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.view-btn:hover {
+    background: #e65300;
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #ff6500;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">DEVKISHIN</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>OUR PRODUCTS</h1>
+    <p>Premium Hydraulic Seals & Industrial Solutions</p>
+</section>
+
+<section class="products">
+<div class="card">
+
+    <div class="card-content">
+
+      <img src="/uploads/1796128596396-oil_seal.jpg"
+     alt="Oil Seals"
+     class="product-image">
+        <p>High quality oil seals for industrial machinery and hydraulic systems.</p>
+
+        <a href="oil-seals.html" class="view-btn">
+            View Details →
+        </a>
+
+    </div>
+</div>
+
+<div class="card">
+    <img src="/uploads/piston-seal.png" alt="Piston Seals">
+
+    <div class="card-content">
+        <h3>Piston Seals</h3>
+
+        <p>
+            High-quality piston seals designed to maintain
+            hydraulic pressure and prevent fluid leakage
+            in hydraulic cylinders.
+        </p>
+
+        <a href="piston-seals.html" class="view-btn">
+            View Details →
+        </a>
+    </div>
+</div>
+</div>
+
+    <div class="card">
+      <img src="/uploads/1796193112294-rod.jpg" alt="Rod Seal">
+        <div class="card-content">
+            <h3>Rod Seals</h3>
+            <p>Durable rod seals designed to prevent hydraulic fluid leakage.</p>
+            <a href="rod-seals.html" class="view-btn">
+    View Details →
+</a>
+        </div>
+    </div>
+
+   
+<div class="card">
+    <img src="/uploads/1796192521895-wiper.jpg" alt="Wiper Seals">
+
+    <div class="card-content">
+        <h3>Wiper Seals</h3>
+
+        <p>
+            High-quality wiper seals designed to protect
+            hydraulic cylinders from dust, dirt and
+            external contaminants.
+        </p>
+
+        <a href="wiper-seals.html" class="view-btn">
+            View Details →
+        </a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="/uploads/o-ring.png" alt="O-Rings">
+
+    <div class="card-content">
+        <h3>O-Rings</h3>
+
+        <p>
+            Precision-engineered O-rings for reliable
+            sealing performance in hydraulic systems.
+        </p>
+
+        <a href="o-rings.html" class="view-btn">
+            View Details →
+        </a>
+    </div>
+</div>
+
+    <div class="card">
+    <img src="/uploads/hydraulic-kits.jpg" alt="Hydraulic Kits">
+
+    <div class="card-content">
+        <h3>Hydraulic Kits</h3>
+
+        <p>
+            Complete hydraulic sealing kits designed for
+            maintenance, repair and reliable cylinder performance.
+        </p>
+
+        <a href="hydraulic-kits.html" class="view-btn">
+            View Details →
+        </a>
+    </div>
+</div>
+</section>
+
+<footer>
+    © 2026 Devkishin Hydraulics | All Rights Reserved
+</footer>
+<style>
+  .product-visual img {
+    width: 100%;
+    max-width: 280px;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #ff6500;
+}
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    padding: 10px;
+    background: white;
+}
+
+</style>
+</body>
+</html>

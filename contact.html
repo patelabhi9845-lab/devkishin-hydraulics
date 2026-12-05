@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Devkishin Hydraulics</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#090909;color:white}
+header{padding:22px 7%;background:#151515;border-bottom:2px solid #ff6500;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font-size:25px;color:#ff6500;font-weight:bold}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;transition:.3s}
+nav a:hover,nav a.active{color:#ff6500}
+.hero{text-align:center;padding:75px 20px;background:radial-gradient(circle,#542308,#090909 70%)}
+.hero h1{font-size:clamp(35px,6vw,55px);color:#ff6500;text-shadow:0 0 25px #ff6500}
+.hero p{color:#ccc;margin-top:15px}
+.contact{max-width:850px;margin:50px auto;padding:35px;background:#191919;border:1px solid #393939;border-radius:15px;box-shadow:0 15px 40px #000}
+.contact h2{color:#ff6500;margin-bottom:25px}
+input,textarea{width:100%;padding:15px;margin-bottom:18px;background:#101010;border:1px solid #444;border-radius:6px;color:white;outline:none}
+input:focus,textarea:focus{border-color:#ff6500;box-shadow:0 0 10px #ff650044}
+textarea{height:130px;resize:vertical}
+button{background:#ff6500;color:white;border:0;padding:15px 30px;border-radius:5px;cursor:pointer;font-weight:bold;transition:.3s}
+button:hover{box-shadow:0 0 20px #ff6500;transform:translateY(-3px)}
+.details{text-align:center;color:#bbb;padding:20px 15px 50px;line-height:2}
+.details h3{color:#ff6500}
+footer{text-align:center;padding:25px;border-top:2px solid #ff6500;color:#aaa}
+@media(max-width:600px){header{justify-content:center}.contact{margin:25px 15px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">DEVKISHIN</div>
+<nav>
+    <a href="home.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>CONTACT US</h1>
+<p>Let's Discuss Your Hydraulic Product Requirements</p>
+</section>
+
+<section class="contact">
+<h2>Send Us An Enquiry</h2>
+<form id="contactForm">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<input type="tel" placeholder="Phone Number">
+<input type="text" placeholder="Subject" required>
+<textarea placeholder="Write your message..." required></textarea>
+<button type="submit">SEND ENQUIRY →</button>
+</form>
+<p id="message" style="color:#ff6500;margin-top:15px"></p>
+</section>
+
+<section class="details">
+<h3>DEVKISHIN HYDRAULICS</h3>
+<p>Hydraulic Sealing Products & Industrial Solutions</p>
+<p>For enquiries, please use the contact form.</p>
+</section>
+
+<footer>© 2026 Devkishin Hydraulics | All Rights Reserved</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    document.getElementById("message").textContent =
+    "Thank you! Your enquiry form is ready. Connect a backend to receive messages.";
+});
+</script>
+<div class="contact-numbers">
+    <h2>Contact Devkishin Hydraulics</h2>
+
+    <p>7567574259</p>
+    <a href="tel:7567574259">Call Now</a>
+    <a href="https://wa.me/917567574259">WhatsApp</a>
+
+    <p>9727775311</p>
+    <a href="tel:9727775311">Call Now</a>
+    <a href="https://wa.me/919727775311">WhatsApp</a>
+
+    <p>9377673452</p>
+    <a href="tel:9377673452">Call Now</a>
+    <a href="https://wa.me/919377673452">WhatsApp</a>
+</div>
+</body>
+</html>
