@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Devkishin Hydraulics</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#090909;color:white}
+header{padding:22px 7%;background:#151515;border-bottom:2px solid #ff6500;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font-size:25px;color:#ff6500;font-weight:bold}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;transition:.3s}
+nav a:hover,nav a.active{color:#ff6500;text-shadow:0 0 12px #ff6500}
+.hero{text-align:center;padding:85px 20px;background:radial-gradient(circle,#542308,#090909 70%)}
+.hero h1{font-size:clamp(35px,6vw,60px);color:#ff6500;text-shadow:0 0 25px #ff6500;animation:glow 2s infinite alternate}
+.hero p{color:#ccc;margin-top:18px}
+.content{padding:70px 8%;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.content h2{font-size:35px;margin-bottom:20px}
+.content h2 span{color:#ff6500}
+.content p{color:#bbb;line-height:1.9;margin-bottom:15px}
+.machine{height:220px;display:flex;align-items:center;justify-content:center;perspective:900px}
+.cylinder{width:260px;height:85px;background:linear-gradient(#ddd,#444,#999,#222);border-radius:15px;transform:rotate(-20deg);box-shadow:0 25px 35px #000,0 0 25px #ff650055;animation:float 4s infinite}
+.cards{padding:30px 8% 70px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.card{background:#191919;padding:30px;border:1px solid #333;border-radius:12px;transition:.4s}
+.card:hover{transform:translateY(-12px) rotateX(5deg);border-color:#ff6500;box-shadow:0 15px 30px #ff650044}
+.card h3{color:#ff6500;margin-bottom:15px}
+.card p{color:#bbb;line-height:1.7}
+footer{text-align:center;padding:25px;background:#151515;border-top:2px solid #ff6500;color:#aaa}
+@keyframes float{50%{transform:rotate(-15deg) translateY(-18px)}}
+@keyframes glow{to{text-shadow:0 0 35px #ff6500}}
+@media(max-width:700px){.content{grid-template-columns:1fr;text-align:center}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">DEVKISHIN</div>
+<nav>
+    <a href="home.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>ABOUT OUR COMPANY</h1>
+<p>Engineering Excellence | Industrial Precision | Reliable Performance</p>
+</section>
+
+<section class="content">
+<div>
+<h2>Welcome to <span>Devkishin Hydraulics</span></h2>
+<p>Devkishin Hydraulics is dedicated to providing high-quality hydraulic sealing products and industrial solutions.</p>
+<p>Our focus is on product quality, precision, durability and reliable performance for industrial applications.</p>
+<p>We aim to build long-term relationships with our customers through dependable products and professional service.</p>
+</div>
+<div class="machine">
+<div class="cylinder"></div>
+</div>
+</section>
+
+<section class="cards">
+<div class="card"><h3>OUR MISSION</h3><p>To provide reliable hydraulic sealing solutions with a focus on quality.</p></div>
+<div class="card"><h3>OUR VISION</h3><p>To become a trusted name in hydraulic and industrial sealing solutions.</p></div>
+<div class="card"><h3>OUR QUALITY</h3><p>We focus on precision, durability and consistent product performance.</p></div>
+</section>
+
+<footer>© 2026 Devkishin Hydraulics | All Rights Reserved</footer>
+</body>
+</html>

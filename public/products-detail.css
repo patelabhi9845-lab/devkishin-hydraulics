@@ -1,0 +1,247 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #090909;
+    color: white;
+}
+
+header {
+    padding: 22px 7%;
+    background: #151515;
+    border-bottom: 2px solid #ff6500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.logo {
+    color: #ff6500;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ff6500;
+}
+
+.hero {
+    min-height: 350px;
+    padding: 75px 20px;
+    text-align: center;
+    background: radial-gradient(circle, #512307, #090909 70%);
+}
+
+.hero h1 {
+    color: #ff6500;
+    font-size: clamp(35px, 6vw, 58px);
+    text-shadow: 0 0 25px #ff6500;
+}
+
+.hero p {
+    color: #ccc;
+    margin-top: 20px;
+}
+
+.product-layout {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.product-visual {
+    min-height: 300px;
+    border: 1px solid #63300f;
+    border-radius: 18px;
+    background: radial-gradient(circle, #44200d, #151515);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 900px;
+}
+
+.product-object {
+    width: 220px;
+    height: 110px;
+    border-radius: 15px;
+    background: linear-gradient(#ddd, #555, #aaa, #222);
+    box-shadow: 0 25px 40px #000, 0 0 25px #ff650055;
+    transform: rotate(-20deg);
+    animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+    50% {
+        transform: rotate(-15deg) translateY(-18px);
+    }
+}
+
+.product-info h2 {
+    color: #ff6500;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.product-info p {
+    color: #bbb;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.features {
+    max-width: 1100px;
+    margin: auto;
+    padding: 10px 25px 65px;
+}
+
+.features h2 {
+    color: #ff6500;
+    margin-bottom: 25px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.feature {
+    padding: 25px;
+    background: #191919;
+    border: 1px solid #393939;
+    border-radius: 12px;
+    transition: .4s;
+}
+
+.feature:hover {
+    transform: translateY(-9px);
+    border-color: #ff6500;
+    box-shadow: 0 12px 25px #ff650033;
+}
+
+.feature h3 {
+    color: #ff6500;
+    margin-bottom: 12px;
+}
+
+.feature p {
+    color: #bbb;
+    line-height: 1.7;
+}
+
+.actions {
+    text-align: center;
+    padding: 35px 20px 65px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    margin: 8px;
+    border-radius: 6px;
+    background: #ff6500;
+    color: white;
+    text-decoration: none;
+}
+
+.btn.secondary {
+    background: #292929;
+    border: 1px solid #ff6500;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #151515;
+    border-top: 2px solid #ff6500;
+    color: #aaa;
+}
+
+@media(max-width:750px) {
+    .product-layout {
+        grid-template-columns: 1fr;
+    }
+}
+.product-visual {
+    width: 100%;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-visual img.oring-image {
+    width: 100%;
+    height: 380px;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+.product-visual img.wiper-image {
+    width: 100% !important;
+    height: 380px !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    display: block;
+    margin: auto;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.product-visual img.piston-image {
+    width: 100% !important;
+    height: 380px !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    display: block;
+    margin: auto;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.product-visual img.rod-image {
+    width: 100% !important;
+    height: 380px !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    display: block;
+    margin: auto;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
